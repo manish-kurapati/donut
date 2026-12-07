@@ -1,0 +1,63 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="icon" type="image/svg+xml" href="images/logo.svg">
+<title>Store list — Dolly Donut</title>
+<meta name="description" content="Find Dolly Donut in Downtown Manhattan, the East Village and on the Brooklyn waterfront. Addresses, hours, phone numbers and directions.">
+<link rel="stylesheet" href="css/style.css">
+<link rel="stylesheet" href="css/site.css">
+<link rel="stylesheet" href="css/pages/company.css">
+</head>
+<body data-page="stores">
+<div data-layout="header"></div>
+
+<main class="page-main" id="main">
+<section class="page-hero page-hero--lime">
+<span class="sprinkle" style="left:8%;top:26%;--c:var(--yuzu);--r:30deg"></span>
+<span class="sprinkle" style="left:18%;top:74%;--c:var(--hibiscus);--r:-40deg"></span>
+<span class="sprinkle" style="right:10%;top:30%;--c:var(--cream);--r:60deg"></span>
+<span class="sprinkle" style="right:20%;top:76%;--c:var(--plum);--r:-15deg"></span>
+<nav class="crumbs" aria-label="Breadcrumb"><a href="index.html">Home</a><span aria-hidden="true">/</span><span>Store list</span></nav>
+<h1 class="page-hero__title"><span class="line"><span>Three doors,</span></span><span class="line"><span>all glazed</span></span></h1>
+<p class="page-hero__lead copy">Two shops in Manhattan, one by the water in Brooklyn. Every counter gets the morning batch by 7am.</p>
+</section>
+
+<section class="wrap section st-list" aria-label="Our shops">
+<p class="st-note kicker" data-store-note></p>
+<div class="st-grid" data-store-list></div>
+</section>
+
+<section class="st-deliver" aria-labelledby="st-deliver-title">
+<div class="st-deliver__copy" data-reveal>
+<span class="tag tag--plum co-tilt">Manhattan + Brooklyn</span>
+<h2 class="st-deliver__title" id="st-deliver-title"><span class="line"><span>Can’t make it?</span></span><span class="line"><span>We deliver.</span></span></h2>
+<p class="copy" data-deliver-copy>Seven days a week. Fried this morning, at your door this afternoon, and free on bigger orders.</p>
+<a class="btn btn--ink btn--lg" href="shop.html">Order for delivery</a>
+</div>
+<div class="st-route" aria-hidden="true">
+<svg viewBox="0 0 420 320" class="st-route__svg">
+<path class="st-route__path" id="st-route-path" d="M60 250C120 250 110 150 190 150S270 70 360 70"/>
+<g transform="translate(60 250)"><rect class="st-route__shop" x="-34" y="-46" width="68" height="46" rx="4"/><path class="st-route__awning" d="M-38 -46h76l-6 -16h-64z"/><rect class="st-route__door" x="-8" y="-24" width="16" height="24" rx="2"/></g>
+<g transform="translate(360 70)"><path class="st-route__home" d="M-30 0V-34L0 -58 30 -34V0Z"/><rect class="st-route__door" x="-8" y="-22" width="16" height="22" rx="2"/></g>
+<g class="st-route__donut">
+<circle class="d-dough" r="22"/><path class="d-icing" d="M0-19c6 0 9 3 13 2s6 5 5 9 2 7 0 11-5 5-9 7-7 3-11 1-8-1-11-4-5-6-4-10-2-8 1-11 6-5 10-5z"/><circle class="d-hole" r="6.5"/>
+<path class="d-sprinkles" d="M-10-8l4 2M6-12l2 4M10 4l4-1M-12 6l3 3M2 11l-3 3"/>
+<animateMotion dur="5s" repeatCount="indefinite" keyPoints="0;1" keyTimes="0;1" calcMode="linear"><mpath href="#st-route-path"/></animateMotion>
+</g>
+</svg>
+</div>
+</section>
+</main>
+
+<div data-layout="footer"></div>
+
+<script src="js/vendor/lenis.min.js"></script>
+<script src="js/vendor/gsap.min.js"></script>
+<script src="js/vendor/ScrollTrigger.min.js"></script>
+<script src="js/data.js"></script>
+<script src="js/site.js"></script>
+<script src="js/pages/company.js"></script>
+</body>
+</html>

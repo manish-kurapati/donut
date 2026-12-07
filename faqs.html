@@ -1,0 +1,78 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="icon" type="image/svg+xml" href="images/logo.svg">
+<title>FAQs — Dolly Donut</title>
+<meta name="description" content="Answers about ordering, delivery, ingredients and your Dolly Donut account. Search the questions or filter by topic.">
+<link rel="stylesheet" href="css/style.css">
+<link rel="stylesheet" href="css/site.css">
+<link rel="stylesheet" href="css/pages/company.css">
+</head>
+<body data-page="faqs">
+<div data-layout="header"></div>
+
+<main class="page-main" id="main">
+<section class="page-hero page-hero--yuzu">
+<span class="sprinkle" style="left:9%;top:24%;--c:var(--plum);--r:30deg"></span>
+<span class="sprinkle" style="left:20%;top:74%;--c:var(--hibiscus);--r:-40deg"></span>
+<span class="sprinkle" style="right:11%;top:30%;--c:var(--lime);--r:60deg"></span>
+<span class="sprinkle" style="right:19%;top:76%;--c:var(--cream);--r:-15deg"></span>
+<nav class="crumbs" aria-label="Breadcrumb"><a href="index.html">Home</a><span aria-hidden="true">/</span><span>FAQs</span></nav>
+<h1 class="page-hero__title"><span class="line"><span>Ask us</span></span><span class="line"><span>anything</span></span></h1>
+<p class="page-hero__lead copy">Ordering, delivery, ingredients and accounts. If your question is not here, a real person will answer it.</p>
+</section>
+
+<div class="wrap fq" data-faqs>
+<aside class="fq-side" aria-label="Find a question">
+<div class="fq-search">
+<label class="label" for="fq-q">Search questions</label>
+<div class="fq-search__box">
+<svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><circle cx="11" cy="11" r="6.5"/><path d="m16 16 4 4"/></svg>
+<input class="field" id="fq-q" type="search" placeholder="Vegan, delivery, coupons…" autocomplete="off" data-faq-search>
+</div>
+</div>
+<div class="fq-topics">
+<p class="label" id="fq-topics-label">Topics</p>
+<div class="fq-chips" role="group" aria-labelledby="fq-topics-label" data-faq-chips></div>
+</div>
+<p class="fq-side__note copy">Need a hand with an order right now? <a class="link" href="order-tracking.html">Track it here</a>.</p>
+</aside>
+
+<section class="fq-main" aria-label="Questions and answers">
+<p class="fq-count" data-faq-count aria-live="polite"></p>
+<div data-faq-list></div>
+<div class="empty" data-faq-empty hidden>
+<h2>No crumbs found</h2>
+<p class="copy">Nothing matches that search. Try a shorter word, or just ask us directly.</p>
+<button class="btn btn--ink" type="button" data-faq-reset>Show all questions</button>
+</div>
+</section>
+</div>
+
+<section class="fq-cta" aria-labelledby="fq-cta-title">
+<span class="sprinkle" style="left:6%;top:20%;--c:var(--yuzu);--r:30deg"></span>
+<span class="sprinkle" style="left:14%;top:78%;--c:var(--cream);--r:-50deg"></span>
+<span class="sprinkle" style="right:8%;top:16%;--c:var(--lime);--r:65deg"></span>
+<span class="sprinkle" style="right:16%;top:70%;--c:var(--plum);--r:-20deg"></span>
+<span class="tag tag--yuzu co-tilt">We reply within a day</span>
+<h2 class="fq-cta__title" id="fq-cta-title" data-reveal><span class="line"><span>Still hungry</span></span><span class="line"><span>for answers?</span></span></h2>
+<p class="copy">Our crew answers every message, usually before the second batch comes out of the fryer.</p>
+<div class="fq-cta__actions">
+<a class="btn btn--yuzu btn--lg" href="contact.html">Contact us</a>
+<a class="btn btn--ghost btn--lg" href="mailto:hello@example.com">hello@example.com</a>
+</div>
+</section>
+</main>
+
+<div data-layout="footer"></div>
+
+<script src="js/vendor/lenis.min.js"></script>
+<script src="js/vendor/gsap.min.js"></script>
+<script src="js/vendor/ScrollTrigger.min.js"></script>
+<script src="js/data.js"></script>
+<script src="js/site.js"></script>
+<script src="js/pages/company.js"></script>
+</body>
+</html>

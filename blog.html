@@ -1,0 +1,74 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="icon" type="image/svg+xml" href="images/logo.svg">
+<title>The Dolly Diary — Dolly Donut journal</title>
+<meta name="description" content="The Dolly Diary: recipes, pairings and stories from behind the Dolly Donut fryer. Mostly true, always delicious.">
+<link rel="stylesheet" href="css/style.css">
+<link rel="stylesheet" href="css/site.css">
+<link rel="stylesheet" href="css/pages/blog.css">
+</head>
+<body data-page="blog">
+<div data-layout="header"></div>
+
+<main class="page-main" id="main" data-blog="list">
+<section class="page-hero page-hero--yuzu bhero">
+<span class="sprinkle" style="left:7%;top:24%;--c:var(--hibiscus);--r:30deg"></span>
+<span class="sprinkle" style="left:15%;top:72%;--c:var(--plum);--r:-40deg"></span>
+<span class="sprinkle" style="right:11%;top:28%;--c:var(--lime);--r:60deg"></span>
+<span class="sprinkle" style="right:19%;top:78%;--c:var(--blood);--r:-15deg"></span>
+<nav class="crumbs" aria-label="Breadcrumb"><a href="index.html">Home</a><span aria-hidden="true">/</span><span>Journal</span></nav>
+<p class="kicker bhero__kicker">Issue no. 06 · Autumn 2026</p>
+<h1 class="page-hero__title"><span class="line"><span>The Glaze</span></span><span class="line"><span>Gazette</span></span></h1>
+<p class="page-hero__lead copy">Recipes, rumours and stories from behind the fryer. Mostly true, always delicious, occasionally covered in icing sugar.</p>
+</section>
+
+<div class="wrap blog">
+<nav class="bchips" aria-label="Journal categories" data-chips></nav>
+
+<section aria-label="Latest story" data-featured data-reveal></section>
+
+<section class="blog__more" aria-labelledby="more-title">
+<div class="bsection-head">
+<h2 class="section-title" id="more-title">More from the fryer</h2>
+<p class="copy bsection-head__note">Fresh stories most weeks, fried in small batches.</p>
+</div>
+<div class="bgrid" data-grid data-reveal-stagger></div>
+<aside class="bnews" aria-labelledby="bnews-title" data-inline-newsletter>
+<span class="bnews__ring" aria-hidden="true"></span>
+<p class="kicker">Get the Gazette</p>
+<h3 class="bnews__title" id="bnews-title">New stories, straight to your inbox</h3>
+<p class="copy">One email when a story drops. No spam, just crumbs.</p>
+<form class="bnews__form" data-newsletter novalidate>
+<label class="sr-only" for="blog-nl-email">Email address</label>
+<input class="field" id="blog-nl-email" type="email" name="email" placeholder="you@example.com" autocomplete="email" required>
+<button class="btn btn--ink btn--block" type="submit">Sign me up</button>
+<p class="form-msg" role="status" aria-live="polite"></p>
+</form>
+</aside>
+<nav class="pager" data-pager aria-label="Journal pages"></nav>
+</section>
+
+<section class="bwriters" aria-labelledby="writers-title" data-reveal>
+<div class="bwriters__intro">
+<p class="kicker">The masthead</p>
+<h2 class="section-title" id="writers-title">Who writes this stuff</h2>
+<p class="copy">Two people with flour in their hair and opinions about glaze. Say hi, they love it.</p>
+</div>
+<div class="bwriters__list" data-writers></div>
+</section>
+</div>
+</main>
+
+<div data-layout="footer"></div>
+
+<script src="js/vendor/lenis.min.js"></script>
+<script src="js/vendor/gsap.min.js"></script>
+<script src="js/vendor/ScrollTrigger.min.js"></script>
+<script src="js/data.js"></script>
+<script src="js/site.js"></script>
+<script src="js/pages/blog.js"></script>
+</body>
+</html>

@@ -1,0 +1,59 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="icon" type="image/svg+xml" href="images/logo.svg">
+<title>Track your order — Dolly Donut</title>
+<meta name="description" content="Pop in your Dolly Donut order number and email to see where your donuts are.">
+<meta name="robots" content="noindex">
+<link rel="stylesheet" href="css/style.css">
+<link rel="stylesheet" href="css/site.css">
+<link rel="stylesheet" href="css/pages/account.css">
+</head>
+<body data-page="order-tracking">
+<div data-layout="header"></div>
+
+<main class="page-main" id="main">
+<section class="page-hero page-hero--lime">
+<span class="sprinkle" style="left:9%;top:24%;--c:var(--yuzu);--r:32deg"></span>
+<span class="sprinkle" style="left:15%;top:72%;--c:var(--hibiscus);--r:-38deg"></span>
+<span class="sprinkle" style="right:12%;top:30%;--c:var(--cream);--r:56deg"></span>
+<span class="sprinkle" style="right:20%;top:74%;--c:var(--plum);--r:-14deg"></span>
+<nav class="crumbs" aria-label="Breadcrumb"><a href="index.html">Home</a><span aria-hidden="true">/</span><span>Track an order</span></nav>
+<h1 class="page-hero__title"><span class="line"><span>Where are</span></span><span class="line"><span>my donuts?</span></span></h1>
+<p class="page-hero__lead copy">Pop in your order number and the email you used. We’ll tell you exactly how fried things are.</p>
+</section>
+
+<div class="wrap ac-section trk" data-track>
+<form class="panel trk__form" data-track-form novalidate data-reveal>
+<div class="trk__fields">
+<div class="form-row">
+<label for="trk-id">Order number</label>
+<input class="field" id="trk-id" name="order" type="text" placeholder="GR123456" autocomplete="off" autocapitalize="characters" spellcheck="false" data-validate="required" data-msg-required="Add your order number. It starts with GR.">
+</div>
+<div class="form-row">
+<label for="trk-email">Email</label>
+<input class="field" id="trk-email" name="email" type="email" autocomplete="email" placeholder="you@example.com" data-validate="required email" data-msg-required="Add the email you ordered with.">
+</div>
+<button class="btn btn--ink trk__go" type="submit">Track order</button>
+</div>
+<p class="trk__msg" data-track-msg aria-live="polite"></p>
+<p class="trk__hint copy">Just looking? Try the demo order <button class="trk__demo" type="button" data-demo>DD104221</button> with any email.</p>
+</form>
+
+<div class="trk__result" data-track-result aria-live="polite"></div>
+</div>
+</main>
+
+<div data-layout="footer"></div>
+
+<script src="js/vendor/lenis.min.js"></script>
+<script src="js/vendor/gsap.min.js"></script>
+<script src="js/vendor/ScrollTrigger.min.js"></script>
+<script src="js/data.js"></script>
+<script src="js/site.js"></script>
+<script src="js/pages/account-kit.js"></script>
+<script src="js/pages/checkout.js"></script>
+</body>
+</html>

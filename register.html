@@ -1,0 +1,64 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="icon" type="image/svg+xml" href="images/logo.svg">
+<title>Create account — Dolly Donut</title>
+<meta name="description" content="Create a Dolly Donut account to track orders, keep coupons and save favourite donuts.">
+<meta name="robots" content="noindex">
+<link rel="stylesheet" href="css/style.css">
+<link rel="stylesheet" href="css/site.css">
+<link rel="stylesheet" href="css/pages/account.css">
+</head>
+<body data-page="register">
+<div data-layout="header"></div>
+
+<main class="page-main" id="main">
+<section class="auth" data-auth="register">
+<div class="auth__card">
+<header class="page-hero page-hero--hibiscus auth__head">
+<span class="sprinkle" style="left:8%;top:28%;--c:var(--yuzu);--r:24deg"></span>
+<span class="sprinkle" style="right:10%;top:64%;--c:var(--lilac);--r:-30deg"></span>
+<span class="sprinkle" style="right:18%;top:22%;--c:var(--cream);--r:50deg"></span>
+<nav class="crumbs" aria-label="Breadcrumb"><a href="index.html">Home</a><span aria-hidden="true">/</span><a href="account.html">Account</a><span aria-hidden="true">/</span><span>Create account</span></nav>
+<h1 class="page-hero__title"><span class="line"><span>Join the</span></span><span class="line"><span>riot</span></span></h1>
+<p class="page-hero__lead copy">Track orders, keep your coupons and save the flavours you love.</p>
+</header>
+<div class="auth__body">
+<p class="notice notice--lilac auth__already" data-already hidden></p>
+<form class="auth__form" data-register-form novalidate>
+<div class="form-row">
+<label for="rg-name">Name</label>
+<input class="field" id="rg-name" name="fullname" type="text" autocomplete="name" placeholder="Rosa Delgado" data-validate="required" data-msg-required="What should we call you?">
+</div>
+<div class="form-row">
+<label for="rg-email">Email</label>
+<input class="field" id="rg-email" name="email" type="email" autocomplete="email" placeholder="you@example.com" data-validate="required email" data-msg-required="We need an email for your receipts.">
+</div>
+<div class="form-row">
+<label for="rg-pass">Password</label>
+<input class="field" id="rg-pass" name="password" type="password" autocomplete="new-password" placeholder="8 characters or more" data-validate="required min:8" data-msg-required="Pick a password." aria-describedby="rg-pass-hint">
+<p class="field-hint" id="rg-pass-hint">At least 8 characters. Sprinkles optional.</p>
+</div>
+<label class="check auth__check"><input type="checkbox" name="remember" checked> Remember me</label>
+<button class="btn btn--pink btn--lg btn--block" type="submit">Create account</button>
+<p class="auth__demo">Demo store: your name and email stay in this browser, the password is never saved.</p>
+</form>
+<p class="auth__switch copy">Already one of us? <a class="link" href="login.html">Log in</a></p>
+</div>
+</div>
+</section>
+</main>
+
+<div data-layout="footer"></div>
+
+<script src="js/vendor/lenis.min.js"></script>
+<script src="js/vendor/gsap.min.js"></script>
+<script src="js/vendor/ScrollTrigger.min.js"></script>
+<script src="js/data.js"></script>
+<script src="js/site.js"></script>
+<script src="js/pages/account-kit.js"></script>
+<script src="js/pages/account.js"></script>
+</body>
+</html>

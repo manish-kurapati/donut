@@ -1,0 +1,79 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="icon" type="image/svg+xml" href="images/logo.svg">
+<title>Coming soon — Dolly Donut</title>
+<meta name="description" content="The Holiday Riot Box lands December 12 at 9am: twelve brand-new flavours, only 500 boxes. Get on the list to hear first.">
+<link rel="stylesheet" href="css/style.css">
+<link rel="stylesheet" href="css/site.css">
+<link rel="stylesheet" href="css/pages/company.css">
+</head>
+<body data-page="coming-soon">
+<!-- site.js needs the header placeholder to run, so it stays even on this landing page. -->
+<div data-layout="header"></div>
+
+<main class="page-main" id="main">
+<section class="cs" aria-labelledby="cs-title">
+<div class="cs__bits" aria-hidden="true">
+<span class="sprinkle" style="--x:1.5%;--y:36%;--r:30deg;--c:var(--yuzu)"></span>
+<span class="sprinkle" style="--x:2%;--y:94%;--r:-50deg;--c:var(--hibiscus)"></span>
+<span class="sprinkle" style="--x:47%;--y:9%;--r:70deg;--c:var(--lime)"></span>
+<span class="sprinkle" style="--x:50%;--y:58%;--r:-20deg;--c:var(--cream)"></span>
+<span class="sprinkle" style="--x:47%;--y:93%;--r:45deg;--c:var(--blood)"></span>
+<span class="sprinkle" style="--x:62%;--y:14%;--r:10deg;--c:var(--lilac)"></span>
+<span class="sprinkle" style="--x:93%;--y:8%;--r:-60deg;--c:var(--hibiscus)"></span>
+<span class="sprinkle" style="--x:97%;--y:50%;--r:35deg;--c:var(--yuzu)"></span>
+<span class="sprinkle" style="--x:88%;--y:93%;--r:-30deg;--c:var(--lime)"></span>
+<span class="sprinkle" style="--x:68%;--y:95%;--r:80deg;--c:var(--lilac)"></span>
+</div>
+
+<div class="cs__copy">
+<a class="logo cs__logo" href="index.html" aria-label="Dolly Donut home">
+<img class="logo__image" src="images/dolly-donut-wordmark.svg" alt="Dolly Donut">
+<span class="logo__sub">donut co.</span>
+</a>
+<span class="tag tag--yuzu co-tilt">The Holiday Riot Box</span>
+<h1 class="page-hero__title cs__title" id="cs-title"><span class="line"><span>Something</span></span><span class="line"><span>sweet is</span></span><span class="line"><span>coming</span></span></h1>
+<p class="copy cs__lead">Twelve brand-new flavours, one very limited box. Only 500 of them drop on <time datetime="2026-12-12T09:00">December 12 at 9am</time>, and we expect them to vanish faster than the glaze sets.</p>
+
+<div class="cs__count" data-countdown="2026-12-12T09:00:00">
+<div class="cs__tiles" aria-live="off" aria-hidden="true">
+<div class="cs__tile"><span data-cd="d">00</span><small>Days</small></div>
+<div class="cs__tile"><span data-cd="h">00</span><small>Hours</small></div>
+<div class="cs__tile"><span data-cd="m">00</span><small>Minutes</small></div>
+<div class="cs__tile"><span data-cd="s">00</span><small>Seconds</small></div>
+</div>
+<p class="sr-only" data-cd-summary>The box launches on December 12 at 9am.</p>
+</div>
+
+<form class="cs__form" data-newsletter novalidate>
+<label class="label" for="cs-email">Get first dibs</label>
+<div class="cs__form-row">
+<input class="field" id="cs-email" type="email" name="email" placeholder="you@example.com" autocomplete="email" required>
+<button class="btn btn--yuzu" type="submit">Notify me</button>
+</div>
+<p class="form-msg" role="status" aria-live="polite"></p>
+</form>
+</div>
+
+<div class="cs__art">
+<div class="cs__plate">
+<img src="images/coming-soon-box.webp" alt="A plum gift box tied with a ribbon, lid lifted to show glazed donuts inside" width="900" height="900">
+</div>
+<span class="sticker cs__sticker" aria-hidden="true">Only<br>500<br>boxes</span>
+</div>
+</section>
+</main>
+
+<div data-layout="footer"></div>
+
+<script src="js/vendor/lenis.min.js"></script>
+<script src="js/vendor/gsap.min.js"></script>
+<script src="js/vendor/ScrollTrigger.min.js"></script>
+<script src="js/data.js"></script>
+<script src="js/site.js"></script>
+<script src="js/pages/company.js"></script>
+</body>
+</html>

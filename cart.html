@@ -1,0 +1,103 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="icon" type="image/svg+xml" href="images/logo.svg">
+<title>Your bag — Dolly Donut</title>
+<meta name="description" content="Your Dolly Donut bag: tweak quantities, add a coupon and check out before the morning batch sells out.">
+<meta name="robots" content="noindex">
+<link rel="stylesheet" href="css/style.css">
+<link rel="stylesheet" href="css/site.css">
+<link rel="stylesheet" href="css/pages/account.css">
+</head>
+<body data-page="cart">
+<div data-layout="header"></div>
+
+<main class="page-main" id="main">
+<section class="page-hero page-hero--yuzu">
+<span class="sprinkle" style="left:9%;top:26%;--c:var(--hibiscus);--r:28deg"></span>
+<span class="sprinkle" style="left:18%;top:72%;--c:var(--plum);--r:-36deg"></span>
+<span class="sprinkle" style="right:11%;top:32%;--c:var(--lime);--r:58deg"></span>
+<span class="sprinkle" style="right:19%;top:74%;--c:var(--cream);--r:-12deg"></span>
+<nav class="crumbs" aria-label="Breadcrumb"><a href="index.html">Home</a><span aria-hidden="true">/</span><a href="shop.html">Shop</a><span aria-hidden="true">/</span><span>Bag</span></nav>
+<h1 class="page-hero__title"><span class="line"><span>Your bag</span></span></h1>
+<p class="page-hero__lead copy" data-bag-lead>Everything you picked, still warm in spirit.</p>
+</section>
+
+<div class="wrap ac-section" data-bag>
+<div class="bag" data-bag-full hidden>
+<div class="bag__main">
+<div class="meter panel" data-meter aria-live="polite"></div>
+
+<section class="bag__lines" aria-labelledby="bag-lines-title">
+<h2 class="sr-only" id="bag-lines-title">Items in your bag</h2>
+<div class="bag__head" aria-hidden="true">
+<span>Donut</span><span>Price</span><span>Quantity</span><span>Total</span><span></span>
+</div>
+<ul class="bag__list" data-lines></ul>
+</section>
+
+<a class="link bag__back" href="shop.html">← Keep shopping</a>
+</div>
+
+<aside class="bag__side" aria-label="Order summary">
+<div class="panel sum">
+<h2 class="sum__title">Summary</h2>
+
+<form class="coupon" data-coupon-form novalidate>
+<label class="label" for="coupon-code">Coupon code</label>
+<div class="coupon__row">
+<input class="field" id="coupon-code" name="code" type="text" placeholder="e.g. FIRSTBOX20" autocomplete="off" autocapitalize="characters" spellcheck="false">
+<button class="btn btn--ink" type="submit">Apply</button>
+</div>
+<p class="coupon__msg" data-coupon-msg role="status" aria-live="polite"></p>
+<div data-coupon-state></div>
+</form>
+
+<div data-totals></div>
+
+<a class="btn btn--pink btn--lg btn--block" href="checkout.html">Checkout</a>
+<p class="sum__note copy">Delivery fee and slot are confirmed at checkout. Codes live in <a class="link" href="coupons.html">My coupons</a>.</p>
+
+<div class="secure" aria-label="Payment security">
+<p class="secure__item"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="5" y="10.5" width="14" height="10" rx="2"/><path d="M8 10.5V8a4 4 0 0 1 8 0v2.5"/></svg>Secure checkout</p>
+<p class="secure__item"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><circle cx="12" cy="12" r="8"/><circle cx="12" cy="12" r="2.8"/></svg>Fresh or your money back</p>
+<div class="secure__methods">
+<span class="label">We accept</span>
+<span class="badge">Credit card</span><span class="badge">Debit card</span><span class="badge">Pay on delivery</span>
+</div>
+</div>
+</div>
+</aside>
+</div>
+
+<div class="bag-empty" data-bag-empty hidden>
+<div class="empty">
+<span class="empty__ring" aria-hidden="true"></span>
+<h2>Your bag is empty</h2>
+<p class="copy">Not a crumb in here. The fryer has been on since 5am, so let’s fix that.</p>
+<a class="btn btn--ink btn--lg" href="shop.html">Shop all donuts</a>
+</div>
+<section class="section--tight">
+<div class="section-head">
+<h2 class="section-title">Popular right now</h2>
+<a class="link label" href="shop.html?sort=popular">See them all</a>
+</div>
+<div class="pgrid pgrid--four" data-popular></div>
+</section>
+</div>
+</div>
+</main>
+
+<div data-layout="footer"></div>
+
+<script src="js/vendor/lenis.min.js"></script>
+<script src="js/vendor/gsap.min.js"></script>
+<script src="js/vendor/ScrollTrigger.min.js"></script>
+<script src="js/data.js"></script>
+<script src="js/site.js"></script>
+<script src="js/pages/account-kit.js"></script>
+<script src="js/pages/cart.js"></script>
+</body>
+</html>

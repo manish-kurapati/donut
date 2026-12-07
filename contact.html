@@ -1,0 +1,169 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="icon" type="image/svg+xml" href="images/logo.svg">
+<title>Contact us — Dolly Donut</title>
+<meta name="description" content="Email, call or write to Dolly Donut about orders, catering, wholesale or press. Find our three New York shops on the map.">
+<link rel="stylesheet" href="css/style.css">
+<link rel="stylesheet" href="css/site.css">
+<link rel="stylesheet" href="css/pages/company.css">
+</head>
+<body data-page="contact">
+<div data-layout="header"></div>
+
+<main class="page-main" id="main">
+<section class="page-hero page-hero--hibiscus">
+<span class="sprinkle" style="left:8%;top:24%;--c:var(--yuzu);--r:30deg"></span>
+<span class="sprinkle" style="left:17%;top:72%;--c:var(--cream);--r:-40deg"></span>
+<span class="sprinkle" style="right:12%;top:28%;--c:var(--lime);--r:60deg"></span>
+<span class="sprinkle" style="right:21%;top:78%;--c:var(--plum);--r:-15deg"></span>
+<nav class="crumbs" aria-label="Breadcrumb"><a href="index.html">Home</a><span aria-hidden="true">/</span><span>Contact us</span></nav>
+<h1 class="page-hero__title"><span class="line"><span>Talk to</span></span><span class="line"><span>the fryer</span></span></h1>
+<p class="page-hero__lead copy">Orders, catering, wholesale or a strongly held opinion about sprinkles. We read every message, usually with a coffee.</p>
+</section>
+
+<section class="wrap section--tight ct-cards" aria-label="Ways to reach us">
+<ul class="ct-cards__grid" data-reveal-stagger>
+<li class="ct-card" style="--bg:var(--yuzu);--fg:var(--ink);--ic:var(--cream)">
+<span class="ct-card__icon"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" aria-hidden="true"><rect x="3.5" y="5.5" width="17" height="13" rx="2"/><path d="m4 7 8 6 8-6"/></svg></span>
+<h2 class="kicker">Email</h2>
+<a class="ct-card__value ct-card__value--sm" href="mailto:hello@example.com">hello@example.com</a>
+<p class="copy">We reply within one working day.</p>
+</li>
+<li class="ct-card" style="--bg:var(--lime);--fg:var(--cream);--ic:var(--yuzu)">
+<span class="ct-card__icon"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" aria-hidden="true"><path d="M6.5 3.5h3l1.5 4.5-2 1.3a10 10 0 0 0 5.7 5.7l1.3-2 4.5 1.5v3a2 2 0 0 1-2.2 2A16 16 0 0 1 4.5 5.7a2 2 0 0 1 2-2.2z"/></svg></span>
+<h2 class="kicker">Phone</h2>
+<a class="ct-card__value" href="tel:+12125550100">(212) 555-0100</a>
+<p class="copy">Mon–Fri, 8am to 4pm. After that, we are asleep.</p>
+</li>
+<li class="ct-card" style="--bg:var(--plum);--fg:var(--cream);--ic:var(--hibiscus)">
+<span class="ct-card__icon"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="8.5"/><path d="M12 7.5V12l3 2"/></svg></span>
+<h2 class="kicker">Kitchen hours</h2>
+<p class="ct-card__value">Daily from 5am</p>
+<p class="copy">The fryer starts at five. Shops open from 7am.</p>
+</li>
+<li class="ct-card" style="--bg:var(--cream);--fg:var(--ink);--ic:var(--yuzu)">
+<span class="ct-card__icon"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" aria-hidden="true"><path d="M3.5 9.5h17v10h-17z"/><path d="M3.5 9.5 6 4.5h12l2.5 5M9 13.5h6"/></svg></span>
+<h2 class="kicker">Catering</h2>
+<p class="ct-card__value">50 donuts and up</p>
+<p class="copy">Weddings, offices, launches. <a class="link" href="#contact-form" data-pick-topic="Catering">Plan an order</a></p>
+</li>
+</ul>
+</section>
+
+<section class="wrap section ct-main" aria-label="Send us a message and find our shops">
+<div class="ct-formcard" id="contact-form" data-reveal>
+<div data-contact-wrap>
+<h2 class="ct-formcard__title">Send a note</h2>
+<p class="copy ct-formcard__lead">Fields marked * are required. Order questions are quicker with your order number.</p>
+<form class="ct-form" data-contact-form novalidate>
+<div class="form-grid">
+<div class="form-row">
+<label for="ct-name">Your name *</label>
+<input class="field" id="ct-name" name="name" type="text" autocomplete="name" required aria-describedby="ct-name-err">
+<p class="ct-err" id="ct-name-err"></p>
+</div>
+<div class="form-row">
+<label for="ct-email">Email *</label>
+<input class="field" id="ct-email" name="email" type="email" autocomplete="email" placeholder="you@example.com" required aria-describedby="ct-email-err">
+<p class="ct-err" id="ct-email-err"></p>
+</div>
+<div class="form-row">
+<label for="ct-topic">Topic *</label>
+<select class="field" id="ct-topic" name="topic" required aria-describedby="ct-topic-err">
+<option value="">Pick one</option>
+<option>Order question</option>
+<option>Catering</option>
+<option>Wholesale</option>
+<option>Press</option>
+<option>Something else</option>
+</select>
+<p class="ct-err" id="ct-topic-err"></p>
+</div>
+<div class="form-row">
+<label for="ct-order">Order number <span class="ct-opt">(optional)</span></label>
+<input class="field" id="ct-order" name="order" type="text" placeholder="GR123456" autocomplete="off" aria-describedby="ct-order-hint ct-order-err">
+<p class="ct-hint" id="ct-order-hint">Starts with GR, found in your confirmation email.</p>
+<p class="ct-err" id="ct-order-err"></p>
+</div>
+<div class="form-row span-2">
+<label for="ct-msg">Message *</label>
+<textarea class="field" id="ct-msg" name="message" rows="6" required aria-describedby="ct-msg-err" placeholder="Tell us everything. Crumbs welcome."></textarea>
+<p class="ct-err" id="ct-msg-err"></p>
+</div>
+</div>
+<div class="ct-form__foot">
+<button class="btn btn--ink btn--lg" type="submit">Send message</button>
+<p class="form-msg is-error" data-contact-status role="status" aria-live="polite"></p>
+</div>
+</form>
+</div>
+<div class="ct-success" data-contact-success role="status" aria-live="polite"></div>
+</div>
+
+<figure class="ct-map" data-reveal>
+<svg class="ct-map__svg" viewBox="0 0 560 500" role="img" aria-labelledby="ct-map-title ct-map-desc">
+<title id="ct-map-title">Map of our three shops</title>
+<desc id="ct-map-desc">A drawn map of lower Manhattan and Brooklyn. Downtown and Eastside are in Manhattan, Riverside sits across the East River in Brooklyn.</desc>
+<defs>
+<clipPath id="ct-mh"><path d="M0 0H350L322 120 296 250 248 372 170 462 0 500Z"/></clipPath>
+<clipPath id="ct-bk"><path d="M560 170 430 240 362 372 296 462 262 500H560Z"/></clipPath>
+</defs>
+<rect class="m-water" width="560" height="500"/>
+<path class="m-land" d="M0 0H350L322 120 296 250 248 372 170 462 0 500Z"/>
+<path class="m-land" d="M560 170 430 240 362 372 296 462 262 500H560Z"/>
+<g clip-path="url(#ct-mh)">
+<g transform="rotate(-28 180 250)">
+<path class="m-street" d="M-200 40H700M-200 92H700M-200 144H700M-200 196H700M-200 248H700M-200 300H700M-200 352H700M-200 404H700M-200 456H700M-200 508H700"/>
+<path class="m-ave" d="M20 -200V800M110 -200V800M200 -200V800M290 -200V800"/>
+</g>
+<path class="m-ave m-ave--wide" d="M120 -10 150 140 120 300 60 520"/>
+<rect class="m-park" x="40" y="380" width="64" height="44" rx="4" transform="rotate(-28 72 402)"/>
+</g>
+<g clip-path="url(#ct-bk)">
+<g transform="rotate(12 450 380)">
+<path class="m-street" d="M200 250H800M200 300H800M200 350H800M200 400H800M200 450H800M200 500H800"/>
+<path class="m-ave" d="M380 100V700M450 100V700M520 100V700"/>
+</g>
+</g>
+<path class="m-bridge" d="M262 330 384 372"/>
+<path class="m-bridge" d="M290 240 438 262"/>
+<text class="m-water-label" transform="translate(352 172) rotate(-62)">East River</text>
+<g class="m-compass" transform="translate(510 52)"><circle r="22"/><path d="M0 -14 6 4H-6Z"/><text y="16">N</text></g>
+
+<g class="m-pin" style="--pin:var(--hibiscus)" transform="translate(176 318)">
+<circle class="m-pulse" r="10"/>
+<path d="M0 0C-12-14-15-22-15-29a15 15 0 1 1 30 0C15-22 12-14 0 0Z"/><circle cy="-29" r="5.5"/>
+<g transform="translate(-58 -78)"><rect width="116" height="28" rx="5"/><text x="58" y="18.5">Downtown</text></g>
+</g>
+<g class="m-pin" style="--pin:var(--yuzu)" transform="translate(262 190)">
+<circle class="m-pulse" r="10"/>
+<path d="M0 0C-12-14-15-22-15-29a15 15 0 1 1 30 0C15-22 12-14 0 0Z"/><circle cy="-29" r="5.5"/>
+<g transform="translate(-128 -44)"><rect width="104" height="28" rx="5"/><text x="52" y="18.5">Eastside</text></g>
+</g>
+<g class="m-pin" style="--pin:var(--blood)" transform="translate(420 420)">
+<circle class="m-pulse" r="10"/>
+<path d="M0 0C-12-14-15-22-15-29a15 15 0 1 1 30 0C15-22 12-14 0 0Z"/><circle cy="-29" r="5.5"/>
+<g transform="translate(-60 -80)"><rect width="120" height="28" rx="5"/><text x="60" y="18.5">Riverside</text></g>
+</g>
+</svg>
+<figcaption>
+<ul class="ct-legend" data-contact-legend></ul>
+<a class="btn btn--ink btn--block" href="stores.html">See all stores and hours</a>
+</figcaption>
+</figure>
+</section>
+</main>
+
+<div data-layout="footer"></div>
+
+<script src="js/vendor/lenis.min.js"></script>
+<script src="js/vendor/gsap.min.js"></script>
+<script src="js/vendor/ScrollTrigger.min.js"></script>
+<script src="js/data.js"></script>
+<script src="js/site.js"></script>
+<script src="js/pages/company.js"></script>
+</body>
+</html>

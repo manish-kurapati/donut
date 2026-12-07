@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 350 110" role="img" aria-label="Dolly Donut">
+  <g transform="translate(5 5) rotate(-10 50 50)">
+    <circle cx="51" cy="50" r="42" fill="#EDBF86" stroke="#23201F" stroke-width="4"/>
+    <path d="M11 43C15 20 31 8 51 8c22 0 39 15 42 37-6 4-10 2-14-2-5-4-10-2-12 4-2 7-9 8-14 2-5-5-11-3-14 4-4 7-10 7-15 1-4-5-8-5-13-2z" fill="#F4561E" stroke="#23201F" stroke-width="4" stroke-linejoin="round"/>
+    <circle cx="51" cy="50" r="14" fill="#F2C318" stroke="#23201F" stroke-width="4"/>
+    <path d="m31 29 5 4m18-14 4 5m24 8-5 4m-45 31 5-4m35 9-5-4" stroke="#F3EEE6" stroke-width="4" stroke-linecap="round"/>
+  </g>
+  <text x="109" y="53" fill="#23201F" font-family="Georgia,serif" font-size="49" font-style="italic" font-weight="700" letter-spacing="-3">Dolly</text>
+  <text x="116" y="93" fill="#3E1F55" font-family="Arial,sans-serif" font-size="38" font-weight="900" letter-spacing="5">DONUT</text>
+  <path d="m321 20 3 7 7 3-7 3-3 7-3-7-7-3 7-3z" fill="#D3266E"/>
+</svg>

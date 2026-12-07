@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="icon" type="image/svg+xml" href="images/logo.svg">
+<title>My coupons — Dolly Donut</title>
+<meta name="description" content="Every Dolly Donut discount code in one wallet. Copy a code or drop it straight into your bag.">
+<meta name="robots" content="noindex">
+<link rel="stylesheet" href="css/style.css">
+<link rel="stylesheet" href="css/site.css">
+<link rel="stylesheet" href="css/pages/account.css">
+</head>
+<body data-page="coupons">
+<div data-layout="header"></div>
+
+<main class="page-main" id="main">
+<section class="page-hero page-hero--hibiscus">
+<span class="sprinkle" style="left:8%;top:24%;--c:var(--yuzu);--r:30deg"></span>
+<span class="sprinkle" style="left:16%;top:70%;--c:var(--lilac);--r:-40deg"></span>
+<span class="sprinkle" style="right:12%;top:30%;--c:var(--lime);--r:60deg"></span>
+<span class="sprinkle" style="right:20%;top:74%;--c:var(--cream);--r:-15deg"></span>
+<nav class="crumbs" aria-label="Breadcrumb"><a href="index.html">Home</a><span aria-hidden="true">/</span><a href="account.html">Account</a><span aria-hidden="true">/</span><span>My coupons</span></nav>
+<h1 class="page-hero__title"><span class="line"><span>My coupons</span></span></h1>
+<p class="page-hero__lead copy">Little tickets to more donuts. Copy a code or send it straight to your bag.</p>
+</section>
+
+<div class="wrap ac-section">
+<p class="notice cpn__note" data-reveal><span><strong>House rules:</strong> one code per order, added in your bag before checkout. Expired codes stay here, greyed out, for nostalgia.</span></p>
+<ul class="tickets" data-coupons data-reveal-stagger aria-label="Coupons"></ul>
+</div>
+</main>
+
+<div data-layout="footer"></div>
+
+<script src="js/vendor/lenis.min.js"></script>
+<script src="js/vendor/gsap.min.js"></script>
+<script src="js/vendor/ScrollTrigger.min.js"></script>
+<script src="js/data.js"></script>
+<script src="js/site.js"></script>
+<script src="js/pages/account-kit.js"></script>
+<script src="js/pages/cart.js"></script>
+</body>
+</html>

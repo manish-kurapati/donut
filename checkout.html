@@ -1,0 +1,154 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="icon" type="image/svg+xml" href="images/logo.svg">
+<title>Checkout — Dolly Donut</title>
+<meta name="description" content="Tell us where the donuts go and when. Pick a delivery day and slot, then place your Dolly Donut order.">
+<meta name="robots" content="noindex">
+<link rel="stylesheet" href="css/style.css">
+<link rel="stylesheet" href="css/site.css">
+<link rel="stylesheet" href="css/pages/account.css">
+</head>
+<body data-page="checkout">
+<div data-layout="header"></div>
+
+<main class="page-main" id="main">
+<section class="page-hero page-hero--cream">
+<span class="sprinkle" style="left:8%;top:28%;--c:var(--hibiscus);--r:34deg"></span>
+<span class="sprinkle" style="left:17%;top:70%;--c:var(--yuzu);--r:-30deg"></span>
+<span class="sprinkle" style="right:10%;top:30%;--c:var(--lime);--r:62deg"></span>
+<span class="sprinkle" style="right:18%;top:72%;--c:var(--plum);--r:-18deg"></span>
+<nav class="crumbs" aria-label="Breadcrumb"><a href="index.html">Home</a><span aria-hidden="true">/</span><a href="cart.html">Bag</a><span aria-hidden="true">/</span><span>Checkout</span></nav>
+<h1 class="page-hero__title"><span class="line"><span>Checkout</span></span></h1>
+<p class="page-hero__lead copy">Three quick bits: who you are, where you are, how you’ll pay. Then we fry.</p>
+</section>
+
+<div class="wrap ac-section" data-checkout>
+<div class="empty" data-co-empty hidden>
+<span class="empty__ring" aria-hidden="true"></span>
+<h2>Nothing to check out</h2>
+<p class="copy">Your bag is empty, so there’s nothing to deliver yet. Pick a few donuts and come back.</p>
+<a class="btn btn--ink btn--lg" href="shop.html">Shop all donuts</a>
+</div>
+
+<div class="co" data-co-full hidden>
+<form class="co__form" id="checkout-form" data-co-form novalidate>
+<p class="co__status" data-co-status aria-live="polite"></p>
+
+<fieldset class="panel co__group">
+<legend class="co__legend"><span class="co__num" aria-hidden="true">1</span>Contact</legend>
+<div class="form-grid">
+<div class="form-row span-2">
+<label for="co-name">Full name</label>
+<input class="field" id="co-name" name="fullname" type="text" autocomplete="name" placeholder="Rosa Delgado" data-validate="required" data-msg-required="Who are these donuts for?">
+</div>
+<div class="form-row">
+<label for="co-email">Email</label>
+<input class="field" id="co-email" name="email" type="email" autocomplete="email" placeholder="you@example.com" data-validate="required email" data-msg-required="We need an email for your order number.">
+</div>
+<div class="form-row">
+<label for="co-phone">Phone</label>
+<input class="field" id="co-phone" name="phone" type="tel" autocomplete="tel" placeholder="(212) 555-0100" data-validate="required phone" data-msg-required="The courier may need to call you.">
+</div>
+</div>
+</fieldset>
+
+<fieldset class="panel co__group">
+<legend class="co__legend"><span class="co__num" aria-hidden="true">2</span>Delivery</legend>
+<div class="form-grid">
+<div class="form-row span-2">
+<label for="co-address">Street address</label>
+<input class="field" id="co-address" name="address" type="text" autocomplete="address-line1" placeholder="118 Mercer Street" data-validate="required" data-msg-required="Where should we drop them?">
+</div>
+<div class="form-row span-2">
+<label for="co-apt">Apartment, floor, buzzer <span class="co__opt">(optional)</span></label>
+<input class="field" id="co-apt" name="apartment" type="text" autocomplete="address-line2" placeholder="Apt 4B">
+</div>
+<div class="form-row">
+<label for="co-city">City</label>
+<input class="field" id="co-city" name="city" type="text" autocomplete="address-level2" placeholder="New York" data-validate="required" data-msg-required="Which city?">
+</div>
+<div class="form-row">
+<label for="co-zip">ZIP code</label>
+<input class="field" id="co-zip" name="zip" type="text" autocomplete="postal-code" inputmode="numeric" placeholder="10012" data-validate="required zip" data-msg-required="Add your ZIP code.">
+</div>
+<div class="form-row">
+<label for="co-date">Delivery day</label>
+<select class="field" id="co-date" name="date" data-validate="required" data-msg-required="Pick a day." data-co-dates></select>
+</div>
+<div class="form-row">
+<label for="co-slot">Time slot</label>
+<select class="field" id="co-slot" name="slot" data-validate="required" data-msg-required="Pick a time slot.">
+<option value="">Choose a slot</option>
+<option>8–10am</option>
+<option>10am–noon</option>
+<option>Noon–2pm</option>
+<option>2–4pm</option>
+</select>
+</div>
+<div class="form-row span-2">
+<label for="co-notes">Delivery notes <span class="co__opt">(optional)</span></label>
+<textarea class="field" id="co-notes" name="notes" rows="3" placeholder="Gate code, side door, the dog’s name…"></textarea>
+</div>
+</div>
+</fieldset>
+
+<fieldset class="panel co__group">
+<legend class="co__legend"><span class="co__num" aria-hidden="true">3</span>Payment</legend>
+<div class="pay">
+<label class="pay__opt">
+<input type="radio" name="payment" value="delivery" checked>
+<span class="pay__body"><span class="pay__title">Pay on delivery</span><span class="pay__copy">Card or cash at the door, once you’ve seen the box.</span></span>
+</label>
+<label class="pay__opt">
+<input type="radio" name="payment" value="card" aria-describedby="co-card-note">
+<span class="pay__body"><span class="pay__title">Card (demo)</span><span class="pay__copy">How online payment would look in a live store.</span></span>
+</label>
+</div>
+<p class="notice notice--lilac co__card-note" id="co-card-note" data-card-note hidden>Demo store: no payment is taken and no card details are collected.</p>
+</fieldset>
+
+<div class="co__submit">
+<button class="btn btn--pink btn--lg btn--block" type="submit" data-place>Place order</button>
+<p class="co__fine copy">By placing this order you agree to receive one very excited confirmation screen.</p>
+</div>
+</form>
+
+<aside class="co__side" aria-label="Order summary">
+<div class="panel sum">
+<ol class="steps"><li class="is-done">Bag</li><li class="is-current" aria-current="step">Details</li><li>Done</li></ol>
+<div class="sum__head">
+<h2 class="sum__title">Your order</h2>
+<a class="link label" href="cart.html">Edit bag</a>
+</div>
+<div data-co-lines></div>
+<form class="coupon coupon--compact" data-coupon-form novalidate>
+<label class="label" for="co-coupon">Coupon code</label>
+<div class="coupon__row">
+<input class="field" id="co-coupon" name="code" type="text" placeholder="Got a code?" autocomplete="off" autocapitalize="characters" spellcheck="false">
+<button class="btn btn--ink" type="submit">Apply</button>
+</div>
+<p class="coupon__msg" data-coupon-msg role="status" aria-live="polite"></p>
+<div data-coupon-state></div>
+</form>
+<div data-co-totals></div>
+</div>
+</aside>
+</div>
+</div>
+</main>
+
+<div data-layout="footer"></div>
+
+<script src="js/vendor/lenis.min.js"></script>
+<script src="js/vendor/gsap.min.js"></script>
+<script src="js/vendor/ScrollTrigger.min.js"></script>
+<script src="js/data.js"></script>
+<script src="js/site.js"></script>
+<script src="js/pages/account-kit.js"></script>
+<script src="js/pages/cart.js"></script>
+<script src="js/pages/checkout.js"></script>
+</body>
+</html>
